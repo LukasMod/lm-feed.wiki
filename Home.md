@@ -2,7 +2,7 @@
 
 ### Libraries
 
-expo
+* expo
 * eslint, prettier, husky, typescript
 * react-navigation 6
 * mobx (root for multiple stores, local stores instead useState)
