@@ -7,6 +7,7 @@
 * react-navigation 6
 * mobx (root for multiple stores, local stores instead useState)
 * typescript
+* react-native-testing-library (testing component connected to mobx store)
 
 ### Features
 
