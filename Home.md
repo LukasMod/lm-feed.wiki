@@ -1,6 +1,4 @@
-**EXPO GO URL:** exp://exp.host/@lukasmod/lm-gitcheck
-
-App partially powered by ignite  [InfiniteRed/Ignite](https://github.com/infinitered/ignite)
+**EXPO GO URL:** exp://exp.host/@lukasmod/lm-feed
 
 ### Libraries
 
@@ -10,7 +8,6 @@ App partially powered by ignite  [InfiniteRed/Ignite](https://github.com/infinit
 * mobx (root for multiple stores, local stores instead useState)
 * typescript
 * react-native-testing-library (testing component connected to mobx store)
-* apisauce
 
 ### Features
 
@@ -25,6 +22,6 @@ App partially powered by ignite  [InfiniteRed/Ignite](https://github.com/infinit
 * custom fonts, icon, splash screen
 * bottom tab and header created with react-navigation
 
-![search_results](https://lh3.googleusercontent.com/d/1eEWZqAoARo4ayHxGugUOXzoQG7U9i0RR)
-![no_results](https://lh3.googleusercontent.com/d/1oBcL3uXCP-D5mY92BrPb8i4GCo7pbKVv)
-![details](https://lh3.googleusercontent.com/d/1XNRzrFvO43--PolsHSWpwhpXLCRsOwKE)
+![dashboard_screen](https://lh3.googleusercontent.com/d/12aDdIalp9s0DZAxtL06udDjYUcNQmYjU)
+
+![create_new_post_screen](https://lh3.googleusercontent.com/d/151pycM9_AaTfP84TCCYhov-EorTPUJqc)
