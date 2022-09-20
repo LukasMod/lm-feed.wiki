@@ -1,5 +1,7 @@
 **EXPO GO URL:** exp://exp.host/@lukasmod/lm-feed
 
+App partially powered by ignite [InfiniteRed/Ignite](https://github.com/infinitered/ignite)
+
 ### Libraries
 
 * expo
